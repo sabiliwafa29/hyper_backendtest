@@ -22,4 +22,12 @@ class Courier extends Model
         'level' => 'integer',
         'is_active' => 'boolean',
     ];
+
+    /**
+     * Determine if the courier is elite (level 5).
+     */
+    public function isElite(): bool
+    {
+        return $this->level === 5;
+    }
 }
